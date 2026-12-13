@@ -86,6 +86,10 @@ pub struct Cli {
     #[arg(short('K'), long)]
     pub no_dev: bool,
 
+    /// Shortcut: show top 15 largest individual files
+    #[arg(short('O'), long)]
+    pub top: bool,
+
     /// For screen readers. Removes bars. Adds new column: depth level (May want
     /// to use -p too for full path)
     #[arg(short('R'), long)]

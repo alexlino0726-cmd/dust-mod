@@ -116,6 +116,7 @@ fn get_regex_value(maybe_value: Option<&Vec<String>>) -> Vec<Regex> {
 fn main() {
     let mut options = Cli::parse();
     if options.no_dev { let dev_dirs = vec!["target".to_string(), "node_modules".to_string(), ".git".to_string(), "dist".to_string(), "build".to_string()]; match &mut options.ignore_directory { Some(dirs) => dirs.extend(dev_dirs), None => options.ignore_directory = Some(dev_dirs) } }
+    if options.top { options.only_file = true; options.reverse = true; if options.number_of_lines.is_none() { options.number_of_lines = Some(15); } }
     if options.heavy { options.reverse = true; if options.min_size.is_none() { options.min_size = Some("50M".to_string()); } }
     let config = get_config(options.config.as_ref());
 
