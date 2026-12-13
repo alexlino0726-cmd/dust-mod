@@ -82,6 +82,10 @@ pub struct Cli {
     #[arg(short('H'), long)]
     pub heavy: bool,
 
+    /// Shortcut: ignore common build and dependency directories (target, node_modules, .git, dist, build)
+    #[arg(short('K'), long)]
+    pub no_dev: bool,
+
     /// For screen readers. Removes bars. Adds new column: depth level (May want
     /// to use -p too for full path)
     #[arg(short('R'), long)]
