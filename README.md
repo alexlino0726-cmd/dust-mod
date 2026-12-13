@@ -1,4 +1,4 @@
-﻿# dust-mod
+# dust-mod
 
 Fork personalizado de [bootandy/dust](https://github.com/bootandy/dust) compilado en Rust para Windows, con filtros rápidos y paleta semáforo.
 
@@ -13,7 +13,7 @@ Fork personalizado de [bootandy/dust](https://github.com/bootandy/dust) compilad
 
 ## Ejemplos
 ```powershell
-dust -H C:\Users\Alex\proyectos
-dust -K C:\Users\Alex\proyectos
-dust -O C:\Users\Alex\proyectos
+dust -H C:\ruta\a\tu\carpeta
+dust -K C:\ruta\a\tu\carpeta
+dust -O C:\ruta\a\tu\carpeta
 ```
