@@ -19,7 +19,7 @@ use thousands::Separable;
 
 pub static SI_UNITS: [&str; 5] = ["P", "T", "G", "M", "K"];
 pub static IEC_UNITS: [&str; 5] = ["Pi", "Ti", "Gi", "Mi", "Ki"];
-static BLOCKS: [char; 5] = ['█', '▓', '▒', '░', ' '];
+static BLOCKS: [char; 5] = ['■', '▪', '▫', '·', ' '];
 const FILETIME_SHOW_LENGTH: usize = 19;
 
 pub struct InitialDisplayData {
