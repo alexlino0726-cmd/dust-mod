@@ -114,7 +114,8 @@ fn get_regex_value(maybe_value: Option<&Vec<String>>) -> Vec<Regex> {
 }
 
 fn main() {
-    let options = Cli::parse();
+    let mut options = Cli::parse();
+    if options.heavy { options.reverse = true; if options.min_size.is_none() { options.min_size = Some("50M".to_string()); } }
     let config = get_config(options.config.as_ref());
 
     let errors = RuntimeErrors::default();

@@ -79,6 +79,8 @@ pub struct Cli {
     /// Minimum size file to include in output
     #[arg(short('z'), long)]
     pub min_size: Option<String>,
+    #[arg(short('H'), long)]
+    pub heavy: bool,
 
     /// For screen readers. Removes bars. Adds new column: depth level (May want
     /// to use -p too for full path)
